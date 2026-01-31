@@ -1,0 +1,131 @@
+.inbox-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-family: 'Roboto', Arial, sans-serif;
+}
+.inbox-title {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #202124;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+.inbox-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+.inbox-tabs button {
+  background: none;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  color: #5f6368;
+  cursor: pointer;
+  border-radius: 8px 8px 0 0;
+  transition: all 0.2s ease;
+}
+.inbox-tabs button:hover {
+  background: #f1f3f4;
+  color: #1a73e8;
+}
+.inbox-tabs button.active {
+  color: #1a73e8;
+  font-weight: 500;
+  border-bottom: 3px solid #1a73e8;
+}
+.message-card {
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  transition: background 0.2s;
+}
+.message-card:hover {
+  background: #f1f3f4;
+}
+.message-card strong {
+  display: block;
+  font-size: 1rem;
+  color: #202124;
+  margin-bottom: 0.3rem;
+}
+.message-card p {
+  font-size: 0.9rem;
+  color: #5f6368;
+  margin: 0;
+}
+.inbox-form input,
+.inbox-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  outline: none;
+  transition: border 0.2s ease-in-out;
+}
+.inbox-form input:focus,
+.inbox-form textarea:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 1px #1a73e8;
+}
+.inbox-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+.submit-btn {
+  background: #1a73e8;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 24px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.submit-btn:hover {
+  background: #1558b0;
+}
+.cancel-btn {
+  background: #f1f3f4;
+  color: #3c4043;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 24px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.cancel-btn:hover {
+  background: #dadce0;
+}
+.message-card.unread {
+  background-color: #f0f8ff; /* light blue */
+  border-left: 4px solid #007bff;
+  font-weight: bold;
+}
+.back-btn {
+  margin-bottom: 10px;
+  padding: 6px 12px;
+  background:#0077cc;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.back-btn:hover {
+  background: #0077cc;
+}

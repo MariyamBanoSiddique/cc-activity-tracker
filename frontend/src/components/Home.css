@@ -1,0 +1,168 @@
+/* Home Page Container */
+.home-page {
+  padding: 20px;
+  flex: 1;
+}
+
+/* Section Styling */
+.section {
+  margin: 30px auto;
+  padding: 20px;
+  width: calc(100% - 40px);
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.section h2 {
+  margin-bottom: 10px;
+  color: #4834d4;
+}
+
+/* Intro Section */
+.intro p {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Quick Links Buttons */
+.quick-links .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.quick-links button {
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.3s;
+}
+
+.quick-links button:hover {
+  background: #341f97;
+}
+
+/* Feature Grid */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.feature-card {
+  background: #f1f2f6;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Event List */
+.event-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.event-list li {
+  background: #f9f9f9;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-left: 5px solid #4834d4;
+  border-radius: 6px;
+}
+
+/* Testimonials */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.testimonial {
+  background: #f7f1e3;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.testimonial p {
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.testimonial span {
+  font-weight: bold;
+  color: #2d3436;
+}
+/* Center content for specific sections */
+.section.intro,
+.section.quick-links,
+.section.events {
+  text-align: center;
+}
+
+/* Center buttons inside Quick Links */
+.quick-links .buttons {
+  justify-content: center;
+}
+
+/* Optional: make buttons wrap nicely and stay centered */
+.quick-links .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Center event list items */
+.event-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  list-style: none;
+}
+
+.event-list li {
+  width: 100%;
+  max-width: 500px;
+  text-align: left;
+}
+/* Buttons */
+button:hover {
+  background-color: #5e50ee;
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+
+/* Feature Cards */
+.feature-card:hover {
+  background-color: #dfe6e9;
+  transform: translateY(-3px);
+  transition: all 0.3s ease;
+}
+
+/* Event List Items */
+.event-list li:hover {
+  background-color: #e0e0ff;
+  transform: scale(1.01);
+  transition: all 0.3s ease;
+}
+
+/* Testimonial Boxes */
+.testimonial:hover {
+  background-color: #f0e5ff;
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}

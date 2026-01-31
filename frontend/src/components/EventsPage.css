@@ -1,0 +1,105 @@
+.events-page {
+  padding: 20px;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.events-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  padding: 8px 16px;
+  border: none;
+  background: #0077cc;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #005fa3;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.event-card {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.event-card h2 {
+  margin: 0 0 8px;
+}
+
+.event-card p {
+  margin: 4px 0;
+}
+
+/* Description and posted_at always visible */
+.event-card .desc,
+.event-card small {
+  max-height: none;
+  opacity: 1;
+  overflow: visible;
+  margin-top: 8px;
+  color: #333; /* ensure visible on white background */
+  white-space: pre-wrap; /* keep line breaks */
+  transition: none; /* remove hover hiding effect */
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;      
+  gap: 10px;             
+  margin: 15px 0;
+  align-items: center;
+}
+
+.filters input,
+.filters select,
+.filters button {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.filters input[type="text"],
+.filters input[type="date"] {
+  flex: 1; 
+  min-width: 200px;
+}
+
+.filters select {
+  min-width: 150px;
+}
+
+.filters button {
+  background-color: #f44336;
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s ease-in-out;
+}
+
+.filters button:hover {
+  background-color: #d32f2f;
+}

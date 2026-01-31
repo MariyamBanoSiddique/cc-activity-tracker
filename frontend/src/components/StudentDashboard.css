@@ -1,0 +1,126 @@
+.dashboard-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.back-btn {
+  position: absolute;
+  right: 0;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.student-header {
+  background: #eef2ff;
+  padding: 16px 30px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  text-align: center;
+}
+.student-header h2 {
+  margin: 0;
+  color: #1e3a8a;
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 25px 0;
+  text-align: center;
+  color: #111827;
+}
+.activities-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.activity-card {
+  background: #ffffff;
+  padding: 20px 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.activity-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+.activity-card p {
+  margin: 6px 0;
+  color: #374151;
+  font-size: 0.95rem;
+}
+.activity-card strong {
+  color: #111827;
+}
+
+.status-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.status-tag.approved {
+  background: #ecfdf5;
+  color: #047857;
+}
+.status-tag.pending {
+  background: #fff7ed;
+  color: #c2410c;
+}
+.status-tag.rejected {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.card-footer {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.view-attachment-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.view-attachment-btn:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+.student-info {
+  display: flex;
+  justify-content: center; 
+  gap: 30px;                 
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #374151;
+}
+.student-info p {
+  margin: 0;
+}
